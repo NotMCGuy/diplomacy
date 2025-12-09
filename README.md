@@ -1,2 +1,3 @@
-# diplomacy
-The Github for the diplomacy mod! I aim to keep it open so contibutions and issues are easier to fix!
+# Diplomacy Mod
+
+The Diplomacy Mod introduces a full political and negotiation system into Minecraft, allowing players and teams to interact through formal agreements instead of relying only on combat. Players can establish alliances, create peace treaties, manage territorial claims, negotiate trade deals, and structure their relationships with other groups in a more strategic and immersive way. The mod focuses on cooperation, conflict resolution, and world-building, providing servers with tools to shape nations, develop stable regions, and manage disputes through diplomacy rather than force. Perfect for SMPs, factions, and large multiplayer worlds where politics and collaboration matter.
